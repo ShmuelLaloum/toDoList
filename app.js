@@ -15,7 +15,7 @@ clearBtn.addEventListener("click", clearTasks);
 function addTask() {
     const text = taskInput.value.trim(); // מסירים רווחים מיותרים
 
-    if (text === "") {
+    if (text === "") {//bgrfbgrb
         alert("אי אפשר להוסיף משימה ריקה");
         return;
     }
