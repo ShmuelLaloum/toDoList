@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif; /* בחירת פונט */
+    direction: rtl; /* כתיבה מימין לשמאל */
+    background: #f0f0f0; /* צבע רקע */
+}
+
+.container {
+    width: 400px; /* רוחב הקופסה */
+    margin: 50px auto; /* מרכז את הקופסה */
+    background: white; /* צבע רקע */
+    padding: 20px; /* רווח פנימי */
+    border-radius: 10px; /* פינות עגולות */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* צל */
+}
+
+.input-area {
+    display: flex; /* מסדר אלמנטים בשורה */
+    gap: 10px; /* רווח ביניהם */
+}
+
+input {
+    flex: 1; /* שדה המשימה תופס את כל המקום האפשרי */
+    padding: 10px; /* גודל פנימי */
+    font-size: 16px; /* גודל טקסט */
+}
+
+button {
+    padding: 10px 20px; /* גודל הכפתור */
+    cursor: pointer; /* סמן יד */
+}
+
+#clearBtn {
+    background: #ff4d4d; /* אדום */
+    color: white; /* טקסט לבן */
+    border: none; /* בלי מסגרת */
+}
+
+li {
+    background: #e9e9e9; /* רקע למשימה */
+    margin-top: 10px; /* רווח בין משימות */
+    padding: 10px; /* רווח פנימי */
+    border-radius: 5px; /* פינות עגולות */
+    list-style-type: none; /* בלי נקודות */
+    display: flex; /* שם משימה + כפתור */
+    justify-content: space-between; /* פיזור לצדדים */
+}

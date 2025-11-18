@@ -1,0 +1,26 @@
+<!DOCTYPE html> <!-- אומר לדפדפן שזה דף HTML מודרני -->
+<html lang="he"> <!-- השפה של הדף היא עברית -->
+<head>
+    <meta charset="UTF-8"> <!-- מאפשר כתיבה בעברית -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- התאמה למובייל -->
+    <title>To Do List</title> <!-- הכותרת שמופיעה בטאב -->
+
+    <link rel="stylesheet" href="style.css"> <!-- חיבור קובץ ה-CSS -->
+</head>
+<body>
+
+    <div class="container"> <!-- קופסה מרכזית שמחזיקה את הטודו ליסט -->
+        <h1>רשימת משימות</h1> <!-- כותרת -->
+
+        <div class="input-area"> <!-- אזור השדה וכפתורי הפעולות -->
+            <input id="taskInput" type="text" placeholder="הכנס משימה..."> <!-- שדה כתיבת משימה -->
+            <button id="addBtn">הוסף</button> <!-- כפתור שמוסיף משימה -->
+            <button id="clearBtn">נקה הכל</button> <!-- כפתור שמוחק את כל המשימות -->
+        </div>
+
+        <ul id="taskList"></ul> <!-- כאן תופענה המשימות -->
+    </div>
+
+    <script src="app.js"></script> <!-- חיבור קובץ ה-JavaScript -->
+</body>
+</html>
